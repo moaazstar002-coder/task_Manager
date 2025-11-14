@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style_task.css" />
+</head>
+<body>
+  <div class="theme-switcher">
+    <button id="themeBtn" class="theme-btn">🌙 Dark Mode</button>
+  </div>
+
+  <h1> Task Manager</h1>
+
+  <div class="stats">
+    <div class="stat-item">
+      <span class="stat-label">Total Tasks:</span>
+      <span class="stat-value" id="totalCount">0</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-label">Completed:</span>
+      <span class="stat-value" id="completedCount">0</span>
+    </div>
+  </div>
+
+  <div class="search-container">
+    <input type="text" id="searchInput" placeholder="🔍 Search tasks..." />
+  </div>
+
+  <div id="inputt">
+    <input type="text" id="input" placeholder="Add task here" />
+  </div>
+
+  <div id="button">
+    <button id="addbtn">➕ Add Task</button>
+    <button id="remove">🗑️ Remove Last</button>
+    <button id="clearAll">🔄 Clear All</button>
+  </div>
+  
+  <div id="div">
+    <div id="emptyMessage" class="empty-message">
+      <p>📝 No tasks yet. Add one to get started!</p>
+    </div>
+    <ol id="tasklist"></ol>
+  </div>
+
+  <script src="tasks.js"></script>
+</body>
+</html>
